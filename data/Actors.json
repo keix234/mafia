@@ -1,0 +1,11 @@
+[
+null,
+{"id":1,"battlerName":"","characterIndex":2,"characterName":"People1","classId":1,"equips":[0,0,102,103,0],"faceIndex":2,"faceName":"People1","traits":[],"initialLevel":1,"maxLevel":99,"name":"サトル","nickname":"","note":"","profile":"ピルハ村出身ピルハ村育ちのイール村住み。"},
+{"id":2,"battlerName":"","characterIndex":0,"characterName":"SF_People1","classId":2,"equips":[0,0,2,103,0],"faceIndex":0,"faceName":"SF_People1","traits":[],"initialLevel":1,"maxLevel":99,"name":"ミナト","nickname":"","note":"","profile":"ピルハ村に住む小学生。\n自分の家がマフィアに壊されたらしい。"},
+{"id":3,"battlerName":"","characterIndex":1,"characterName":"People1","classId":3,"equips":[0,0,2,103,0],"faceIndex":1,"faceName":"People1","traits":[],"initialLevel":1,"maxLevel":99,"name":"ハナ","nickname":"","note":"","profile":"イール村に住む宿屋の娘。\n非常に運がいい。"},
+{"id":4,"battlerName":"","characterIndex":6,"characterName":"People2","classId":1,"equips":[45,0,47,4,0],"faceIndex":6,"faceName":"People2","traits":[],"initialLevel":1,"maxLevel":99,"name":"シンジ","nickname":"","note":"","profile":"駆け出しの旅人。\n練習して戦闘などは得意。"},
+{"id":5,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":7,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":8,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""}
+]
